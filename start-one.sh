@@ -44,3 +44,5 @@ adb install Treble.apk
 adb install shizuku.apk
 python3 jdwp_socket.py 'id'
 python3 jdwp_shi.py
+
+adb disconnect "$ADDR"

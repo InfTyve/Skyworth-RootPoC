@@ -44,3 +44,5 @@ adb connect "$ADDR"
 #adb install Treble.apk
 python3 jdwp_socket.py 'id'
 python3 jdwp_shi.py
+
+adb disconnect "$ADDR"
